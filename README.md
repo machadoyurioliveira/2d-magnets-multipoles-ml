@@ -104,6 +104,6 @@ Para reproduzir todo o pipeline desde a origem (Relatório de IC) até o dataset
 - **Scripts da Triagem Multipolar & Hamiltonianos Efetivos da IC:** [`src/ic_screening/triagem_multipolos_plato.py`](src/ic_screening/triagem_multipolos_plato.py) e [`src/ic_screening/gera_hamiltonianos_fk.py`](src/ic_screening/gera_hamiltonianos_fk.py)
 - **Roadmap de Reprodução 100 % (Local vs. Cluster):** [`docs/10_roadmap_reproducao_100.md`](docs/10_roadmap_reproducao_100.md)
 - **Nomenclatura, Rótulos e Convenções:** [`docs/11_nomenclatura_e_rotulos.md`](docs/11_nomenclatura_e_rotulos.md)
-- **Livro Didático (SHAP Top-20 + Modelos):** [`docs/Interpretabilidade_SHAP.pdf`](docs/Interpretabilidade_SHAP.pdf)
+- **Descrição (SHAP Top-20 + Modelos):** [`docs/Interpretabilidade_SHAP.pdf`](docs/Interpretabilidade_SHAP.pdf)
 - **Economia Computacional DFT:** [`docs/09_economia_computacional.md`](docs/09_economia_computacional.md)
 - **Script SHAP OOF 50 folds:** [`src/experiments/gerar_interpretabilidade_shap.py`](src/experiments/gerar_interpretabilidade_shap.py)
