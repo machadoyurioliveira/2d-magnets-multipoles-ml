@@ -1,9 +1,10 @@
 # Changelog
 
-Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Datas aproximadas (mês/ano).
+Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). 
 
 ## [Não lançado]
 ### Adicionado
+- (2026-12-01) `src/ic_screening/`: Versionados o funil multipolar com platô da IC (`triagem_multipolos_plato.py`) e o gerador de Hamiltonianos efetivos simbólicos $f(\mathbf{k})$ (`gera_hamiltonianos_fk.py`).
 - (2026-12-01) `src/dft_setup/` e `src/dft_audit/`: Versionados scripts VASP/SLURM (`run_vaspkit_workflow_v3.py`, `run_all.py`, `run_material.sh`, `submit_vasp_array.slurm`) e análise de bandas/spin splitting (`plot_splitting_batch.py`, `plot_splitting_summary.py`).
 - (2026-12-01) `src/dft_audit/`: Versionados `extrair_magmom_sem_leakage.py`, `generate_summary_table.py` e `generate_summary_table_2.py` (auditoria DFT dos rótulos FM/AFM e extração sem vazamento de `|MAGMOM|`).
 - (2026-12-01) `src/dataset/extrai_c2db_etapa0.py`: Script unificado da Etapa 0 (`.db` do C2DB $\rightarrow$ filtro não-magnético, raio de platô, tensores multipolares locais, `POSCAR_<ID>` e CSV base compatível com `extrai_descritores_estruturais.py`), validado nos IDs 16, 18 e 26 de `c2db-2022-11-30.db`.
