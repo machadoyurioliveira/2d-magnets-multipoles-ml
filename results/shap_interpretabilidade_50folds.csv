@@ -1,0 +1,475 @@
+feature;familia;freq_50_folds;mean_abs_shap_oof;spearman_val_vs_shap;direcao_dominante;rank
+MAGMOM_Inicial_Soma_Abs;Estrutura / Rede / MAGMOM;50;0.30115742923879724;0.7440936455198209;Alto valor -> AFM (+);1
+MagpieData_avg_dev_NpValence;Composição (Magpie);50;0.2712998253600115;-0.7137674000762333;Alto valor -> FM (-);2
+MagpieData_avg_dev_GSmagmom;Composição (Magpie);49;0.22181666582336215;0.75586282818874;Alto valor -> AFM (+);3
+ExchPath_Angulo_Max;Estrutura / Rede / MAGMOM;50;0.1859126318924311;-0.6652738570124169;Alto valor -> FM (-);4
+OXI_spin_hund_ion_M;Eletrônica / Oxidação;50;0.1592577464787953;0.6961664183418604;Alto valor -> AFM (+);5
+MagpieData_avg_dev_SpaceGroupNumber;Composição (Magpie);50;0.14725605622190185;0.31414538825382593;Alto valor -> AFM (+);6
+GKA_delta_chi_MX;GKA (Geometria/Supertroca);49;0.13758261853967985;-0.5244846730918719;Alto valor -> FM (-);7
+MagpieData_mean_NdUnfilled;Composição (Magpie);50;0.13338462216444147;-0.1955704176190094;Alto valor -> FM (-);8
+MagpieData_minimum_GSvolume_pa;Composição (Magpie);49;0.12922607143221587;-0.6811071410667145;Alto valor -> FM (-);9
+MagpieData_range_MeltingT;Composição (Magpie);48;0.12837075770252981;0.4921637114595828;Alto valor -> AFM (+);10
+MagpieData_mean_GSmagmom;Composição (Magpie);48;0.11479180700014331;0.6633079991012338;Alto valor -> AFM (+);11
+MagpieData_avg_dev_MendeleevNumber;Composição (Magpie);49;0.1146003938143266;-0.13480357277500266;Alto valor -> FM (-);12
+MagpieData_mean_MendeleevNumber;Composição (Magpie);48;0.10693095927457623;0.6949441957520555;Alto valor -> AFM (+);13
+MagpieData_avg_dev_Column;Composição (Magpie);50;0.09795818899856361;0.12304910770757578;Alto valor -> AFM (+);14
+GKA2_ratio_d2_d1_MM;GKA (Geometria/Supertroca);48;0.09625111685853609;0.9110013726374953;Alto valor -> AFM (+);15
+ELEC_Zval_por_atomo;Eletrônica / Oxidação;48;0.09604721244080039;0.14650110941897937;Alto valor -> AFM (+);16
+MagpieData_avg_dev_NUnfilled;Composição (Magpie);49;0.09507654769293108;-0.6035533870129367;Alto valor -> FM (-);17
+GKA_d_MX_min;GKA (Geometria/Supertroca);46;0.09213995983970208;0.19490261018980845;Alto valor -> AFM (+);18
+GKA_d_MM_mean_6A;GKA (Geometria/Supertroca);45;0.08985815585832435;0.4223620428962632;Alto valor -> AFM (+);19
+GKA_ratio_dMM_dMX;GKA (Geometria/Supertroca);43;0.08842213534761921;-0.31134735424229243;Alto valor -> FM (-);20
+Densidade_Quad_Mag;Multipolos Elétricos;39;0.080021152186439;0.8718044113035427;Alto valor -> AFM (+);21
+Anisotropia_Relativa_Quad;Multipolos Elétricos;36;0.07984641219205342;-0.715910765470799;Alto valor -> FM (-);22
+CoordFP_pentagonal pyramidal CN_6_Std;Estrutura / Rede / MAGMOM;35;0.07837939951286388;0.6313335250854928;Alto valor -> AFM (+);23
+GKA2_espessura_z_MX;GKA (Geometria/Supertroca);27;0.06744859276296668;-0.8749050528689287;Alto valor -> FM (-);24
+GKA_ratio_lig_mag;GKA (Geometria/Supertroca);36;0.06526560891326025;0.6584815307658678;Alto valor -> AFM (+);25
+CoordFP_square co-planar CN_4_Max;Estrutura / Rede / MAGMOM;22;0.06222708507529248;0.7075702662646545;Alto valor -> AFM (+);26
+MagpieData_maximum_MeltingT;Composição (Magpie);40;0.05913603256994502;0.09256933964751758;Alto valor -> AFM (+);27
+GKA_d_MM_min_6A;GKA (Geometria/Supertroca);31;0.05859576534090023;-0.37757711755380763;Alto valor -> FM (-);28
+GKA_chi_M_mean;GKA (Geometria/Supertroca);31;0.051536329752111254;0.8037898380311774;Alto valor -> AFM (+);29
+MagpieData_avg_dev_NdValence;Composição (Magpie);41;0.05137526197552608;0.22900175557959113;Alto valor -> AFM (+);30
+GKA_ang_MXM_max_ext;GKA (Geometria/Supertroca);34;0.04914553691269011;-0.13234301904134593;Alto valor -> FM (-);31
+MagpieData_maximum_SpaceGroupNumber;Composição (Magpie);32;0.04779805547290868;0.8203106726122068;Alto valor -> AFM (+);32
+MagpieData_mean_Column;Composição (Magpie);38;0.045885176099718816;-0.09325781425127777;Alto valor -> FM (-);33
+MagpieData_mean_SpaceGroupNumber;Composição (Magpie);34;0.0453652185733046;0.09535465226258981;Alto valor -> AFM (+);34
+MagpieData_mean_NpUnfilled;Composição (Magpie);29;0.04126266365054355;0.5874871386275026;Alto valor -> AFM (+);35
+MagpieData_mean_MeltingT;Composição (Magpie);29;0.04053131942187629;-0.40362251286188394;Alto valor -> FM (-);36
+MagpieData_avg_dev_NdUnfilled;Composição (Magpie);30;0.039472976015060696;-0.12475224571420508;Alto valor -> FM (-);37
+CoordFP_pentagonal pyramidal CN_6_Max;Estrutura / Rede / MAGMOM;18;0.039094525954614844;-0.5932640589453078;Alto valor -> FM (-);38
+Octopolo_YYZ;Multipolos Elétricos;22;0.03696915026047443;0.180131696574984;Alto valor -> AFM (+);39
+MagpieData_mean_NpValence;Composição (Magpie);31;0.03667067135396229;0.37401275025800745;Alto valor -> AFM (+);40
+MagpieData_mode_NpUnfilled;Composição (Magpie);28;0.03602828432254269;0.8179415477610185;Alto valor -> AFM (+);41
+MagpieData_mean_Electronegativity;Composição (Magpie);25;0.034900067072573315;0.7416414978085675;Alto valor -> AFM (+);42
+GKA_rad_M_mean;GKA (Geometria/Supertroca);26;0.03443491396844855;-0.057904300369115785;Alto valor -> FM (-);43
+MagpieData_avg_dev_Electronegativity;Composição (Magpie);28;0.0340908353703141;-0.11325808855383762;Alto valor -> FM (-);44
+CoordFP_hexagonal planar CN_6_Std;Estrutura / Rede / MAGMOM;19;0.033543132732277506;0.600322602167808;Alto valor -> AFM (+);45
+Densidade_Dip_Mag;Multipolos Elétricos;21;0.03307206824746506;-0.33504799564233484;Alto valor -> FM (-);46
+Quadrupolo_XX;Multipolos Elétricos;21;0.03225049798546196;0.055721212602321844;Alto valor -> AFM (+);47
+CoordFP_pentagonal planar CN_5_Media;Estrutura / Rede / MAGMOM;16;0.03201499918050568;-0.4947704178979652;Alto valor -> FM (-);48
+Quadrupolo_YY;Multipolos Elétricos;17;0.028897967720593755;0.805868925000333;Alto valor -> AFM (+);49
+GKA_ang_MXM_mean_ext;GKA (Geometria/Supertroca);18;0.028679162948948792;-0.713869722222355;Alto valor -> FM (-);50
+ExchPath_Dist_MM_Media;Estrutura / Rede / MAGMOM;21;0.028620830210364233;-0.7318211960809935;Alto valor -> FM (-);51
+Octopolo_YZZ;Multipolos Elétricos;15;0.027876339426821346;0.7690533784859149;Alto valor -> AFM (+);52
+ExchPath_Angulo_Min;Estrutura / Rede / MAGMOM;21;0.02769465171955424;-0.773957550688647;Alto valor -> FM (-);53
+Dipolo_Z;Multipolos Elétricos;16;0.02496554239572444;0.5194119014327958;Alto valor -> AFM (+);54
+Quadrupolo_YZ;Multipolos Elétricos;18;0.024382124628806633;-0.5812639537053313;Alto valor -> FM (-);55
+MagpieData_mean_GSvolume_pa;Composição (Magpie);16;0.023946982473880298;0.07743240553989592;Alto valor -> AFM (+);56
+MagpieData_avg_dev_MeltingT;Composição (Magpie);17;0.023476987283957588;0.5775084033321098;Alto valor -> AFM (+);57
+Octopolo_YYY;Multipolos Elétricos;16;0.022681543912876825;0.6033353299507216;Alto valor -> AFM (+);58
+ExchPath_Dist_MM_Min;Estrutura / Rede / MAGMOM;16;0.022585638256078434;-0.5659294080514655;Alto valor -> FM (-);59
+Razao_Quad_YZ_Mag;Multipolos Elétricos;15;0.022469884686463954;-0.7082148207482236;Alto valor -> FM (-);60
+MagpieData_mean_NUnfilled;Composição (Magpie);18;0.02225063791112318;0.159484378155818;Alto valor -> AFM (+);61
+CoordFP_octahedral CN_6_Media;Estrutura / Rede / MAGMOM;12;0.021927380839870225;-0.43030427788988423;Alto valor -> FM (-);62
+GKA2_desvio_90_mean;GKA (Geometria/Supertroca);18;0.021497142919397312;-0.4258785610311087;Alto valor -> FM (-);63
+MagpieData_mean_Number;Composição (Magpie);9;0.02081763303277384;-0.6639715441189135;Alto valor -> FM (-);64
+Octopolo_Mag;Multipolos Elétricos;12;0.020158048673952683;-0.2578646454603152;Alto valor -> FM (-);65
+GKA_cos2_theta_max;GKA (Geometria/Supertroca);18;0.01990110751770357;-0.3653173511707531;Alto valor -> FM (-);66
+MagpieData_mean_NdValence;Composição (Magpie);13;0.019198877375408315;-0.769067521946834;Alto valor -> FM (-);67
+Densidade_Oct_Mag;Multipolos Elétricos;13;0.019023096285587588;0.03567153209332079;Não-linear / Mista;68
+CoordFP_square co-planar CN_4_Media;Estrutura / Rede / MAGMOM;10;0.018894934629336047;0.7362985435856393;Alto valor -> AFM (+);69
+Dipolo_Y;Multipolos Elétricos;13;0.018690204105906515;0.5969943325256727;Alto valor -> AFM (+);70
+MagpieData_avg_dev_GSvolume_pa;Composição (Magpie);11;0.018572105236522935;-0.03508185379128583;Não-linear / Mista;71
+MagpieData_range_NUnfilled;Composição (Magpie);15;0.018541379514106202;-0.818696114225864;Alto valor -> FM (-);72
+Razao_Oct_YYY_Mag;Multipolos Elétricos;12;0.018077926813110705;0.4358946656857965;Alto valor -> AFM (+);73
+GKA_d_MX_mean;GKA (Geometria/Supertroca);10;0.017249786998470653;-0.6495127032328224;Alto valor -> FM (-);74
+ExchPath_Angulo_Media;Estrutura / Rede / MAGMOM;14;0.01705964501847018;-0.6260048906223259;Alto valor -> FM (-);75
+MagpieData_range_Electronegativity;Composição (Magpie);13;0.01701233154278477;-0.6795600872845534;Alto valor -> FM (-);76
+MagpieData_range_CovalentRadius;Composição (Magpie);10;0.01559777561642236;0.48380791594263306;Alto valor -> AFM (+);77
+CoordFP_tetrahedral CN_4_Media;Estrutura / Rede / MAGMOM;9;0.015585032074759772;0.77470260194249;Alto valor -> AFM (+);78
+CoordFP_wt CN_4_Max;Estrutura / Rede / MAGMOM;8;0.01470089619764059;0.6920751742247947;Alto valor -> AFM (+);79
+CoordFP_square co-planar CN_4_Std;Estrutura / Rede / MAGMOM;10;0.01452286543569708;0.6555332592075322;Alto valor -> AFM (+);80
+CoordFP_tetrahedral CN_4_Max;Estrutura / Rede / MAGMOM;9;0.014061193065495583;0.7343163109312203;Alto valor -> AFM (+);81
+MagpieData_minimum_Electronegativity;Composição (Magpie);10;0.013907696889914199;0.5706342281999587;Alto valor -> AFM (+);82
+MAGMOM_Inicial_Media_Abs;Estrutura / Rede / MAGMOM;13;0.01389476660742675;0.3874681614488046;Alto valor -> AFM (+);83
+MagpieData_range_SpaceGroupNumber;Composição (Magpie);12;0.01360576965613946;0.744545069150777;Alto valor -> AFM (+);84
+MagpieData_maximum_CovalentRadius;Composição (Magpie);9;0.01356684340455401;-0.33820533001439435;Alto valor -> FM (-);85
+CoordFP_tetrahedral CN_4_Std;Estrutura / Rede / MAGMOM;9;0.012958496346382577;0.70311130595528;Alto valor -> AFM (+);86
+CoordFP_pentagonal pyramidal CN_6_Media;Estrutura / Rede / MAGMOM;7;0.01233357574733813;-0.6207027891554506;Alto valor -> FM (-);87
+GKA_Z_M_mean;GKA (Geometria/Supertroca);11;0.011925307846885252;-0.26921082806023705;Alto valor -> FM (-);88
+CoordFP_trigonal non-coplanar CN_3_Std;Estrutura / Rede / MAGMOM;7;0.011052798302636531;0.740264092284952;Alto valor -> AFM (+);89
+GKA_d_MM_2nd_6A;GKA (Geometria/Supertroca);11;0.010765164068333138;-0.09884639758280157;Alto valor -> FM (-);90
+Octopolo_ZZZ;Multipolos Elétricos;7;0.00998200353104857;-0.3506621175461136;Alto valor -> FM (-);91
+Quadrupolo_Mag;Multipolos Elétricos;8;0.009783279551135598;0.3437628690844483;Alto valor -> AFM (+);92
+CoordFP_trigonal planar CN_3_Std;Estrutura / Rede / MAGMOM;6;0.009710588195666687;0.6745144245490517;Alto valor -> AFM (+);93
+CoordFP_trigonal pyramidal CN_4_Max;Estrutura / Rede / MAGMOM;6;0.009660707787318661;0.5225789570400369;Alto valor -> AFM (+);94
+MagpieData_avg_dev_NValence;Composição (Magpie);9;0.009600098036490897;-0.005690643350051486;Não-linear / Mista;95
+Octopolo_XYZ;Multipolos Elétricos;6;0.00885157452741418;-0.40542974951471383;Alto valor -> FM (-);96
+CoordFP_octahedral CN_6_Max;Estrutura / Rede / MAGMOM;5;0.008386796446567207;-0.3596959350630274;Alto valor -> FM (-);97
+CoordFP_pentagonal planar CN_5_Max;Estrutura / Rede / MAGMOM;4;0.008023582122653788;-0.5110605056343148;Alto valor -> FM (-);98
+Octopolo_XYY;Multipolos Elétricos;4;0.007441890199696795;0.5812133653340522;Alto valor -> AFM (+);99
+Simetria_spacegroup_num;Estrutura / Rede / MAGMOM;4;0.007419143505226096;0.43952318394288825;Alto valor -> AFM (+);100
+Octopolo_XZZ;Multipolos Elétricos;5;0.007130254639202968;-0.4193542471224969;Alto valor -> FM (-);101
+CoordFP_wt CN_6_Media;Estrutura / Rede / MAGMOM;4;0.0069789967097721485;-0.5800967679683854;Alto valor -> FM (-);102
+CoordFP_see-saw-like CN_4_Max;Estrutura / Rede / MAGMOM;4;0.006928162944448625;0.6077003742051871;Alto valor -> AFM (+);103
+MagpieData_range_AtomicWeight;Composição (Magpie);3;0.00624571455325602;-0.5491096933568789;Alto valor -> FM (-);104
+CoordFP_trigonal pyramidal CN_4_Media;Estrutura / Rede / MAGMOM;4;0.006092269684013039;0.44772249176327483;Alto valor -> AFM (+);105
+CoordFP_water-like CN_2_Std;Estrutura / Rede / MAGMOM;5;0.0059641594139624035;-0.2983879547619468;Alto valor -> FM (-);106
+MagpieData_maximum_NUnfilled;Composição (Magpie);6;0.005892661924726244;-0.6686094242236754;Alto valor -> FM (-);107
+CoordFP_wt CN_2_Min;Estrutura / Rede / MAGMOM;4;0.0058852014645020415;-0.5906663476691106;Alto valor -> FM (-);108
+CoordFP_trigonal pyramidal CN_4_Min;Estrutura / Rede / MAGMOM;4;0.005798370857935341;0.28433363846918003;Alto valor -> AFM (+);109
+CoordFP_octahedral CN_6_Std;Estrutura / Rede / MAGMOM;5;0.005759321400311597;0.5200167150584397;Alto valor -> AFM (+);110
+CoordFP_trigonal planar CN_3_Min;Estrutura / Rede / MAGMOM;4;0.005590874025280446;-0.04400412246495845;Não-linear / Mista;111
+MagpieData_range_MendeleevNumber;Composição (Magpie);4;0.0054261281669283935;0.0463172755046105;Não-linear / Mista;112
+CoordFP_hexagonal bipyramidal CN_8_Std;Estrutura / Rede / MAGMOM;3;0.005403054025345034;0.5837646317632258;Alto valor -> AFM (+);113
+MagpieData_range_GSvolume_pa;Composição (Magpie);4;0.005271615491226458;0.0740115889837004;Alto valor -> AFM (+);114
+Quadrupolo_ZY;Multipolos Elétricos;4;0.005155297529832883;-0.3658141363553511;Alto valor -> FM (-);115
+Quadrupolo_XY;Multipolos Elétricos;6;0.005131483421427115;-0.5388735522753831;Alto valor -> FM (-);116
+GKA_p_unfilled_X;GKA (Geometria/Supertroca);6;0.005078306215138896;0.6579492211549984;Alto valor -> AFM (+);117
+CoordFP_wt CN_6_Max;Estrutura / Rede / MAGMOM;2;0.005039283493593208;-0.47546941802829873;Alto valor -> FM (-);118
+MagpieData_minimum_MeltingT;Composição (Magpie);5;0.004777767179300779;-0.5154530482583026;Alto valor -> FM (-);119
+MagpieData_mean_CovalentRadius;Composição (Magpie);3;0.004579880895360925;-0.3594384046243267;Alto valor -> FM (-);120
+GKA_mendeleev_M;GKA (Geometria/Supertroca);6;0.004497083095319632;-0.0505723081062949;Alto valor -> FM (-);121
+MagpieData_mean_GSbandgap;Composição (Magpie);3;0.004443520390742972;0.3227320270810946;Alto valor -> AFM (+);122
+Octopolo_ZYZ;Multipolos Elétricos;2;0.004315766010068752;0.38143663174259906;Alto valor -> AFM (+);123
+CoordFP_pentagonal bipyramidal CN_7_Media;Estrutura / Rede / MAGMOM;2;0.004245337365140326;-0.46574445097375755;Alto valor -> FM (-);124
+MagpieData_avg_dev_NsValence;Composição (Magpie);4;0.004156863977325795;-0.625534977397647;Alto valor -> FM (-);125
+MagpieData_avg_dev_GSbandgap;Composição (Magpie);3;0.003944571764979891;-0.014695948587965635;Não-linear / Mista;126
+MagpieData_avg_dev_CovalentRadius;Composição (Magpie);2;0.0038795991347291025;0.31334142204586257;Alto valor -> AFM (+);127
+MagpieData_avg_dev_Number;Composição (Magpie);3;0.0036869214054236162;-0.06244824638520664;Alto valor -> FM (-);128
+Dipolo_X;Multipolos Elétricos;3;0.0036095961117772546;-0.46555950809183955;Alto valor -> FM (-);129
+MagpieData_avg_dev_Row;Composição (Magpie);3;0.0035870213189773967;-0.17519026335949597;Alto valor -> FM (-);130
+GKA_d_hund_spin_M;GKA (Geometria/Supertroca);4;0.003486280011378563;0.456177350055983;Alto valor -> AFM (+);131
+Octopolo_YZY;Multipolos Elétricos;2;0.0034473504553738724;0.2043861363684751;Alto valor -> AFM (+);132
+CoordFP_linear CN_2_Min;Estrutura / Rede / MAGMOM;3;0.003382484383110347;-0.27919913829229603;Alto valor -> FM (-);133
+ExchPath_Angulo_Std;Estrutura / Rede / MAGMOM;3;0.003126909246394511;-0.22119224640431717;Alto valor -> FM (-);134
+GKA_area_2D_por_mag;GKA (Geometria/Supertroca);3;0.0031235164542636456;-0.2253671773171412;Alto valor -> FM (-);135
+CoordFP_wt CN_4_Media;Estrutura / Rede / MAGMOM;2;0.0030776177517574128;0.4795232829514902;Alto valor -> AFM (+);136
+MagpieData_mode_Electronegativity;Composição (Magpie);3;0.003075631134483198;0.576246665592016;Alto valor -> AFM (+);137
+CoordFP_see-saw-like CN_4_Media;Estrutura / Rede / MAGMOM;2;0.0028154326671730344;0.5258451441382256;Alto valor -> AFM (+);138
+CoordFP_body-centered cubic CN_8_Max;Estrutura / Rede / MAGMOM;2;0.0027462047042705363;0.46661374936897393;Alto valor -> AFM (+);139
+CoordFP_hexagonal planar CN_6_Min;Estrutura / Rede / MAGMOM;2;0.002606041946793522;0.31427632162108776;Alto valor -> AFM (+);140
+Dipolo_Mag;Multipolos Elétricos;2;0.0025556897404850902;-0.025775797801728964;Não-linear / Mista;141
+MagpieData_mean_Row;Composição (Magpie);2;0.0025289472869267646;-0.4552207253688729;Alto valor -> FM (-);142
+CoordFP_body-centered cubic CN_8_Std;Estrutura / Rede / MAGMOM;2;0.0024883067030582926;0.4398679644973146;Alto valor -> AFM (+);143
+Octopolo_XXZ;Multipolos Elétricos;2;0.0022536129894379473;0.179325239031622;Alto valor -> AFM (+);144
+CoordFP_q4 CN_10_Std;Estrutura / Rede / MAGMOM;2;0.0021080215924827537;0.3451089927208884;Alto valor -> AFM (+);145
+Octopolo_XXX;Multipolos Elétricos;2;0.0020699627964964854;0.18220831535004972;Alto valor -> AFM (+);146
+Octopolo_ZXZ;Multipolos Elétricos;1;0.0020542907770277562;-0.21627579596596752;Alto valor -> FM (-);147
+Octopolo_YXY;Multipolos Elétricos;1;0.001982296190708633;0.3237793992054198;Alto valor -> AFM (+);148
+MagpieData_maximum_GSmagmom;Composição (Magpie);6;0.0019658937093020358;0.435495750452365;Alto valor -> AFM (+);149
+GKA_melt_M_mean;GKA (Geometria/Supertroca);2;0.0019385970045927977;0.2844625361025128;Alto valor -> AFM (+);150
+MagpieData_avg_dev_NpUnfilled;Composição (Magpie);2;0.001919588214632359;0.2515639965477131;Alto valor -> AFM (+);151
+GKA_melt_X_mean;GKA (Geometria/Supertroca);2;0.0018981885012157352;-0.24483567033762432;Alto valor -> FM (-);152
+CoordFP_pentagonal pyramidal CN_6_Min;Estrutura / Rede / MAGMOM;2;0.0018769265034145337;-0.1425856134631242;Alto valor -> FM (-);153
+CoordFP_q6 CN_9_Min;Estrutura / Rede / MAGMOM;1;0.0017924346733981932;0.33381624643912794;Alto valor -> AFM (+);154
+Quadrupolo_ZZ;Multipolos Elétricos;1;0.0016419261110894438;-0.3060613235988549;Alto valor -> FM (-);155
+CoordFP_pentagonal bipyramidal CN_7_Max;Estrutura / Rede / MAGMOM;1;0.0015716436206476907;-0.3375705101875766;Alto valor -> FM (-);156
+GKA_group_X_mean;GKA (Geometria/Supertroca);2;0.0015715400421731807;-0.3699495463184234;Alto valor -> FM (-);157
+CoordFP_wt CN_7_Max;Estrutura / Rede / MAGMOM;1;0.0014846879570965326;-0.3418955560847578;Alto valor -> FM (-);158
+Octopolo_XXY;Multipolos Elétricos;1;0.0013815795917610503;0.28708294151338576;Alto valor -> AFM (+);159
+GKA_ratio_melt_MX;GKA (Geometria/Supertroca);1;0.0013460592391060019;0.2689344843995355;Alto valor -> AFM (+);160
+CoordFP_T-shaped CN_3_Std;Estrutura / Rede / MAGMOM;1;0.001279210861909045;0.3593203200293834;Alto valor -> AFM (+);161
+CoordFP_wt CN_5_Max;Estrutura / Rede / MAGMOM;1;0.0012721781220959433;-0.26821547976927745;Alto valor -> FM (-);162
+Octopolo_XZX;Multipolos Elétricos;1;0.0012655735007305613;0.21152622801422763;Alto valor -> AFM (+);163
+CoordFP_tetrahedral CN_4_Min;Estrutura / Rede / MAGMOM;1;0.0012210314479838523;0.3911399313244165;Alto valor -> AFM (+);164
+MagpieData_minimum_MendeleevNumber;Composição (Magpie);1;0.0012200912218499813;0.3033221467176688;Alto valor -> AFM (+);165
+CoordFP_square pyramidal CN_5_Min;Estrutura / Rede / MAGMOM;1;0.0011657596002719204;-0.29772755084169766;Alto valor -> FM (-);166
+CoordFP_wt CN_7_Media;Estrutura / Rede / MAGMOM;1;0.00112866646713152;-0.35061828502274883;Alto valor -> FM (-);167
+MagpieData_mean_NValence;Composição (Magpie);1;0.001097446917449706;-0.3061810998101885;Alto valor -> FM (-);168
+CoordFP_octahedral CN_6_Min;Estrutura / Rede / MAGMOM;1;0.001082317373572377;0.17866780365297807;Alto valor -> AFM (+);169
+CoordFP_rectangular see-saw-like CN_4_Std;Estrutura / Rede / MAGMOM;1;0.0010752422078014884;0.10935242716817375;Alto valor -> AFM (+);170
+GKA_ratio_rad_MX;GKA (Geometria/Supertroca);1;0.001069191106334692;0.038255413564218355;Não-linear / Mista;171
+CoordFP_trigonal non-coplanar CN_3_Media;Estrutura / Rede / MAGMOM;1;0.0009617860000961211;0.09383458384342439;Alto valor -> AFM (+);172
+GKA_rad_X_mean;GKA (Geometria/Supertroca);1;0.0009511658579702206;-0.08212599023660484;Alto valor -> FM (-);173
+MagpieData_range_GSmagmom;Composição (Magpie);2;0.0009055583153625475;0.3703277702480968;Alto valor -> AFM (+);174
+CoordFP_hexagonal planar CN_6_Max;Estrutura / Rede / MAGMOM;1;0.0008369918552453768;-0.13597415635769494;Alto valor -> FM (-);175
+CoordFP_trigonal planar CN_3_Max;Estrutura / Rede / MAGMOM;1;0.00083196771644366;-0.1397270809886747;Alto valor -> FM (-);176
+MagpieData_minimum_SpaceGroupNumber;Composição (Magpie);1;0.0008046362776419097;-0.25378742551675054;Alto valor -> FM (-);177
+CoordFP_pentagonal planar CN_5_Std;Estrutura / Rede / MAGMOM;1;0.0007610221233260977;0.020830662453522976;Não-linear / Mista;178
+CoordFP_L-shaped CN_2_Std;Estrutura / Rede / MAGMOM;1;0.0007242471450677854;-0.23125305326352066;Alto valor -> FM (-);179
+CoordFP_hexagonal bipyramidal CN_8_Min;Estrutura / Rede / MAGMOM;1;0.0006693336344908022;-0.097133378971769;Alto valor -> FM (-);180
+MagpieData_maximum_NpUnfilled;Composição (Magpie);1;0.000637911879159601;0.3921484552525209;Alto valor -> AFM (+);181
+CoordFP_trigonal bipyramidal CN_5_Std;Estrutura / Rede / MAGMOM;1;0.0004880425840646992;-0.0038054784524842885;Não-linear / Mista;182
+CoordFP_wt CN_19_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;183
+CoordFP_wt CN_20_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;184
+CoordFP_wt CN_21_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;185
+CoordFP_wt CN_7_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;186
+CoordFP_hexagonal pyramidal CN_7_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;187
+CoordFP_pentagonal bipyramidal CN_7_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;188
+CoordFP_wt CN_8_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;189
+MagpieData_range_GSbandgap;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;190
+MagpieData_mode_GSbandgap;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;191
+MagpieData_minimum_GSmagmom;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;192
+Octopolo_ZXY;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;193
+CoordFP_q4 CN_12_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;194
+CoordFP_q6 CN_12_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;195
+CoordFP_wt CN_13_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;196
+CoordFP_wt CN_14_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;197
+CoordFP_wt CN_15_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;198
+CoordFP_wt CN_16_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;199
+CoordFP_wt CN_17_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;200
+CoordFP_wt CN_7_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;201
+CoordFP_hexagonal pyramidal CN_7_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;202
+CoordFP_pentagonal bipyramidal CN_7_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;203
+CoordFP_wt CN_22_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;204
+CoordFP_wt CN_23_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;205
+CoordFP_wt CN_24_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;206
+CoordFP_wt CN_1_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;207
+CoordFP_sgl_bd CN_1_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;208
+CoordFP_L-shaped CN_2_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;209
+CoordFP_water-like CN_2_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;210
+CoordFP_bent 120 degrees CN_2_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;211
+CoordFP_bent 150 degrees CN_2_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;212
+CoordFP_q4 CN_10_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;213
+CoordFP_q6 CN_10_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;214
+CoordFP_wt CN_11_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;215
+CoordFP_q2 CN_11_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;216
+CoordFP_q4 CN_11_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;217
+CoordFP_q6 CN_11_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;218
+CoordFP_wt CN_12_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;219
+CoordFP_square co-planar CN_4_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;220
+CoordFP_rectangular see-saw-like CN_4_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;221
+CoordFP_see-saw-like CN_4_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;222
+CoordFP_wt CN_5_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;223
+CoordFP_pentagonal planar CN_5_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;224
+CoordFP_trigonal bipyramidal CN_5_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;225
+CoordFP_wt CN_6_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;226
+CoordFP_wt CN_18_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;227
+CoordFP_wt CN_19_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;228
+CoordFP_wt CN_20_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;229
+CoordFP_wt CN_21_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;230
+CoordFP_wt CN_22_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;231
+CoordFP_wt CN_23_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;232
+CoordFP_wt CN_24_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;233
+CoordFP_wt CN_8_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;234
+CoordFP_body-centered cubic CN_8_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;235
+CoordFP_wt CN_9_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;236
+CoordFP_q2 CN_9_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;237
+CoordFP_q4 CN_9_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;238
+CoordFP_q6 CN_9_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;239
+CoordFP_wt CN_10_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;240
+CoordFP_q2 CN_10_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;241
+CoordFP_wt CN_3_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;242
+CoordFP_trigonal non-coplanar CN_3_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;243
+CoordFP_T-shaped CN_3_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;244
+CoordFP_wt CN_4_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;245
+CoordFP_q4 CN_11_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;246
+CoordFP_q6 CN_11_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;247
+CoordFP_wt CN_12_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;248
+CoordFP_cuboctahedral CN_12_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;249
+CoordFP_q2 CN_12_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;250
+CoordFP_wt CN_9_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;251
+CoordFP_q2 CN_9_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;252
+CoordFP_q4 CN_9_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;253
+CoordFP_wt CN_10_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;254
+CoordFP_q2 CN_10_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;255
+CoordFP_bent 150 degrees CN_2_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;256
+CoordFP_linear CN_2_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;257
+CoordFP_wt CN_3_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;258
+CoordFP_trigonal non-coplanar CN_3_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;259
+CoordFP_T-shaped CN_3_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;260
+CoordFP_rectangular see-saw-like CN_4_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;261
+CoordFP_cuboctahedral CN_12_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;262
+CoordFP_q2 CN_12_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;263
+CoordFP_q4 CN_12_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;264
+CoordFP_q6 CN_12_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;265
+CoordFP_wt CN_13_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;266
+CoordFP_wt CN_14_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;267
+CoordFP_wt CN_15_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;268
+CoordFP_wt CN_16_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;269
+CoordFP_wt CN_17_Min;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;270
+CoordFP_sgl_bd CN_1_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;271
+CoordFP_wt CN_2_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;272
+CoordFP_see-saw-like CN_4_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;273
+CoordFP_trigonal pyramidal CN_4_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;274
+CoordFP_wt CN_5_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;275
+CoordFP_square pyramidal CN_5_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;276
+CoordFP_wt CN_6_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;277
+CoordFP_wt CN_19_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;278
+CoordFP_wt CN_20_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;279
+CoordFP_wt CN_21_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;280
+CoordFP_L-shaped CN_2_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;281
+CoordFP_water-like CN_2_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;282
+CoordFP_bent 120 degrees CN_2_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;283
+CoordFP_q6 CN_11_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;284
+CoordFP_wt CN_12_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;285
+CoordFP_cuboctahedral CN_12_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;286
+CoordFP_q2 CN_12_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;287
+CoordFP_q4 CN_12_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;288
+CoordFP_square pyramidal CN_5_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;289
+CoordFP_trigonal bipyramidal CN_5_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;290
+CoordFP_hexagonal pyramidal CN_7_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;291
+CoordFP_wt CN_8_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;292
+CoordFP_hexagonal bipyramidal CN_8_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;293
+CoordFP_wt CN_1_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;294
+CoordFP_wt CN_22_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;295
+CoordFP_wt CN_23_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;296
+CoordFP_wt CN_24_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;297
+Simetria_crystal_system_int;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;298
+Simetria_is_centrosymmetric;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;299
+CoordFP_wt CN_9_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;300
+CoordFP_q2 CN_9_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;301
+CoordFP_q4 CN_9_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;302
+CoordFP_q6 CN_9_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;303
+CoordFP_wt CN_10_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;304
+CoordFP_q2 CN_10_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;305
+CoordFP_q4 CN_10_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;306
+CoordFP_q6 CN_10_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;307
+CoordFP_wt CN_11_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;308
+CoordFP_q2 CN_11_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;309
+CoordFP_q4 CN_11_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;310
+MagpieData_mode_Number;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;311
+MagpieData_maximum_MendeleevNumber;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;312
+MagpieData_mode_MendeleevNumber;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;313
+MagpieData_minimum_AtomicWeight;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;314
+MagpieData_maximum_AtomicWeight;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;315
+CoordFP_q6 CN_12_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;316
+CoordFP_wt CN_13_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;317
+CoordFP_wt CN_14_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;318
+CoordFP_wt CN_15_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;319
+CoordFP_wt CN_16_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;320
+CoordFP_wt CN_17_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;321
+CoordFP_wt CN_18_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;322
+CoordFP_wt CN_19_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;323
+CoordFP_wt CN_20_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;324
+CoordFP_wt CN_21_Max;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;325
+MagpieData_maximum_Number;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;326
+CoordFP_wt CN_22_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;327
+CoordFP_wt CN_23_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;328
+CoordFP_wt CN_24_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;329
+CoordFP_wt CN_1_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;330
+CoordFP_sgl_bd CN_1_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;331
+CoordFP_wt CN_2_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;332
+Quadrupolo_XZ;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;333
+CoordFP_bent 120 degrees CN_2_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;334
+CoordFP_bent 150 degrees CN_2_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;335
+CoordFP_linear CN_2_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;336
+CoordFP_wt CN_3_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;337
+CoordFP_q6 CN_10_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;338
+CoordFP_wt CN_11_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;339
+CoordFP_q2 CN_11_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;340
+MagpieData_range_Number;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;341
+MagpieData_mode_Row;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;342
+MagpieData_minimum_CovalentRadius;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;343
+MagpieData_mode_CovalentRadius;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;344
+MagpieData_maximum_Electronegativity;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;345
+MagpieData_mean_AtomicWeight;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;346
+MagpieData_avg_dev_AtomicWeight;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;347
+MagpieData_mode_AtomicWeight;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;348
+MagpieData_mode_MeltingT;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;349
+MagpieData_minimum_Column;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;350
+MagpieData_maximum_Column;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;351
+MagpieData_range_Column;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;352
+MagpieData_mode_Column;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;353
+MagpieData_minimum_Row;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;354
+Simetria_n_symmetry_ops;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;355
+MagpieData_minimum_Number;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;356
+MagpieData_range_Row;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;357
+CoordFP_q4 CN_11_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;358
+CoordFP_q6 CN_11_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;359
+CoordFP_wt CN_12_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;360
+CoordFP_cuboctahedral CN_12_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;361
+CoordFP_q2 CN_12_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;362
+CoordFP_q4 CN_12_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;363
+CoordFP_q6 CN_12_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;364
+CoordFP_wt CN_13_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;365
+CoordFP_wt CN_14_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;366
+CoordFP_wt CN_15_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;367
+CoordFP_wt CN_16_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;368
+CoordFP_wt CN_17_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;369
+CoordFP_wt CN_18_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;370
+CoordFP_hexagonal planar CN_6_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;371
+MagpieData_mode_NValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;372
+MagpieData_minimum_NsUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;373
+MagpieData_minimum_NsValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;374
+MagpieData_maximum_NsValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;375
+MagpieData_range_NsValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;376
+MagpieData_mean_NsValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;377
+MagpieData_mode_NsValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;378
+MagpieData_minimum_NpValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;379
+MagpieData_maximum_NpValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;380
+MagpieData_range_NpValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;381
+MagpieData_mode_NpValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;382
+MagpieData_minimum_NdValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;383
+MagpieData_maximum_NdValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;384
+MagpieData_range_NdValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;385
+MagpieData_maximum_Row;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;386
+MagpieData_range_NpUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;387
+MagpieData_minimum_NdUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;388
+MagpieData_maximum_NdUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;389
+MagpieData_range_NdUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;390
+MagpieData_mode_NdValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;391
+MagpieData_minimum_NfValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;392
+MagpieData_maximum_NfValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;393
+MagpieData_range_NfValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;394
+MagpieData_mean_NfValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;395
+MagpieData_avg_dev_NfValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;396
+MagpieData_mode_NfValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;397
+MagpieData_minimum_NValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;398
+MagpieData_maximum_NValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;399
+MagpieData_range_NValence;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;400
+Quadrupolo_YX;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;401
+CoordFP_body-centered cubic CN_8_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;402
+CoordFP_hexagonal bipyramidal CN_8_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;403
+CoordFP_wt CN_9_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;404
+CoordFP_q2 CN_9_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;405
+CoordFP_q4 CN_9_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;406
+CoordFP_q6 CN_9_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;407
+CoordFP_wt CN_10_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;408
+CoordFP_q2 CN_10_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;409
+CoordFP_q4 CN_10_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;410
+CoordFP_linear CN_2_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;411
+CoordFP_wt CN_3_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;412
+CoordFP_trigonal planar CN_3_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;413
+MagpieData_avg_dev_NsUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;414
+MagpieData_mode_NsUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;415
+MagpieData_minimum_NpUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;416
+GKA_mass_X_mean;GKA (Geometria/Supertroca);0;0.0;0.0;Não-linear / Mista;417
+MagpieData_mode_NdUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;418
+MagpieData_minimum_NfUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;419
+MagpieData_maximum_NfUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;420
+MagpieData_range_NfUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;421
+MagpieData_mean_NfUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;422
+MagpieData_avg_dev_NfUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;423
+MagpieData_mode_NfUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;424
+MagpieData_minimum_NUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;425
+MagpieData_mode_NUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;426
+MagpieData_maximum_GSvolume_pa;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;427
+MagpieData_maximum_NsUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;428
+MagpieData_range_NsUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;429
+MagpieData_mean_NsUnfilled;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;430
+GKA_Z_X_max;GKA (Geometria/Supertroca);0;0.0;0.0;Não-linear / Mista;431
+CoordFP_hexagonal pyramidal CN_7_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;432
+CoordFP_wt CN_8_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;433
+CoordFP_T-shaped CN_3_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;434
+CoordFP_rectangular see-saw-like CN_4_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;435
+CoordFP_wt CN_5_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;436
+CoordFP_square pyramidal CN_5_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;437
+CoordFP_trigonal bipyramidal CN_5_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;438
+MagpieData_minimum_GSbandgap;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;439
+MagpieData_maximum_GSbandgap;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;440
+Octopolo_XZY;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;441
+Octopolo_YXX;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;442
+Octopolo_YXZ;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;443
+ExchPath_NumPares;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;444
+CoordFP_wt CN_1_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;445
+CoordFP_sgl_bd CN_1_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;446
+CoordFP_wt CN_2_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;447
+CoordFP_L-shaped CN_2_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;448
+CoordFP_water-like CN_2_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;449
+CoordFP_bent 120 degrees CN_2_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;450
+CoordFP_bent 150 degrees CN_2_Media;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;451
+Octopolo_ZYX;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;452
+Octopolo_ZYY;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;453
+Octopolo_ZZX;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;454
+Octopolo_ZZY;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;455
+GKA_chi_X_mean;GKA (Geometria/Supertroca);0;0.0;0.0;Não-linear / Mista;456
+GKA_d_val_M;GKA (Geometria/Supertroca);0;0.0;0.0;Não-linear / Mista;457
+MagpieData_mode_GSmagmom;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;458
+Octopolo_YYX;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;459
+CoordFP_q6 CN_10_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;460
+CoordFP_wt CN_11_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;461
+CoordFP_q2 CN_11_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;462
+CoordFP_wt CN_4_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;463
+Octopolo_XYX;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;464
+Octopolo_YZX;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;465
+MagpieData_mode_SpaceGroupNumber;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;466
+GKA_group_M_mean;GKA (Geometria/Supertroca);0;0.0;0.0;Não-linear / Mista;467
+MagpieData_mode_GSvolume_pa;Composição (Magpie);0;0.0;0.0;Não-linear / Mista;468
+CoordFP_wt CN_18_Std;Estrutura / Rede / MAGMOM;0;0.0;0.0;Não-linear / Mista;469
+GKA_chi_X_max;GKA (Geometria/Supertroca);0;0.0;0.0;Não-linear / Mista;470
+GKA_ExchPath_Ausente;GKA (Geometria/Supertroca);0;0.0;0.0;Não-linear / Mista;471
+Quadrupolo_ZX;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;472
+Octopolo_ZXX;Multipolos Elétricos;0;0.0;0.0;Não-linear / Mista;473
+GKA_d_unfilled_M;GKA (Geometria/Supertroca);0;0.0;0.0;Não-linear / Mista;474

@@ -1,0 +1,15 @@
+# Testado com Python 3.14 (Windows e Fedora). Sem versões fixadas de propósito;
+# se quiser reprodutibilidade exata, gere um lock com `pip freeze > requirements.lock.txt`.
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+shap
+lime
+matplotlib
+seaborn
+optuna
+pymatgen
+matminer
+openpyxl   # só necessário se for ler .xlsx (não recomendado; ver docs, ADR-013)
